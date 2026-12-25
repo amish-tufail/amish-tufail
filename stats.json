@@ -502,7 +502,8 @@
       0,
       0,
       0,
-      1
+      1,
+      0
     ]
   ],
   "week_starts": [
@@ -561,11 +562,11 @@
     "2026-12-20"
   ],
   "first_day": "2025-12-21",
-  "last_day": "2026-12-24",
+  "last_day": "2026-12-25",
   "streak_current": 1,
   "streak_longest": 361,
   "active_days": 364,
-  "total_days": 369,
+  "total_days": 370,
   "best_day": "2026-01-17",
   "best_day_count": 32,
   "peak": 32
